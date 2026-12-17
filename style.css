@@ -1,0 +1,483 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background-color: #171717;
+}
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img {
+    width: 45px;
+    height: 45px;
+    object-fit: cover;
+}
+
+.logo h1 {
+    color: gold;
+    font-size: 24px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav ul li a {
+    color: #f5f0e8;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+nav ul li a:hover {
+    color: #d6b56d;
+}
+
+.reserve-btn {
+  background-color: #d6b56d;
+  color: #171717;
+  padding: 12px 20px;
+  text-decoration: none;
+}
+
+.hero {
+    height: 600px;
+    background-image: url("IMAGES/background.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 50px 8%;
+}
+
+.small-heading {
+    color: gold;
+}
+
+.hero-content {
+    color: white;
+    max-width: 900px;
+    width: 100%;
+    text-align: center;
+    
+    position: relative;
+    top: 100px;
+}
+
+.hero-content h1 {
+    font-size: 55px;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.hero-btn {
+    display: inline-block;
+    background-color: gold;
+    color: black;
+    padding: 15px 25px;
+    margin-top: 25px;
+    text-decoration: none;
+}
+
+.menu-highlights {
+    background-color: #171717;
+    padding: 70px 8%;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-title p {
+    color: gold;
+    margin-bottom: 10px;
+}
+
+.section-title h2 {
+    color: white;
+    font-size: 35px;
+}
+
+.food-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+@media (max-width: 768px) {
+    .food-container {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .food-card {
+        width: 100%;
+        max-width: 350px;
+    }
+}
+
+.food-card {
+    width: 300px;
+    text-align: center;
+    background-color: #252525;
+    padding: 15px;
+}
+
+.food-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.food-card h3 {
+    color: white;
+    margin: 15px 0;
+}
+
+.food-card p {
+    color: white;
+    margin-bottom: 15px;
+}
+
+.food-card span {
+    color: gold;
+    font-size: 20px;
+}
+
+.view-menu {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.view-menu a {
+    display: inline-block;
+    color: gold;
+    border: 1px solid gold;
+    padding: 12px 25px;
+    text-decoration: none;
+}
+
+.view-menu a:hover {
+    background-color: gold;
+    color: black;
+}
+
+.about {
+    background-color: black;
+    color: white;
+    padding: 0 0 80px;
+}
+
+.about-content {
+    background-image: url("IMAGES/background.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    
+    padding: 250px 8% 80px;
+    text-align: center;
+}
+
+.about-content h1 {
+    font-size: 45px;
+    margin: 15px 0;
+}
+
+.about-content p {
+    line-height: 1.6;
+}
+
+.about-history {
+    max-width: 800px;
+    margin: auto;
+}
+
+.about-history h2 {
+    color: gold;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.about-history p {
+    line-height: 1.8;
+}
+
+.mission-vision {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 60px;
+}
+
+.mission,
+.vision {
+    background-color: #252525;
+    padding: 30px;
+    flex: 1;
+    text-align: center;
+}
+
+.mission h2,
+.vision h2 {
+    color: gold;
+    margin-bottom: 15px;
+}
+
+.mission p,
+.vision p {
+    color: white;
+    line-height: 1.6;
+}
+
+.menu-page {
+    background-color: #171717;
+    color: white;
+    padding: 80px 8%;
+}
+
+.menu-heading {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.menu-heading h1 {
+    font-size: 45px;
+    margin: 15px 0;
+}
+
+.menu-heading p {
+    line-height: 1.6;
+}
+
+.food-menu {
+    background-color: #171717;
+    padding: 40px 8% 80px;
+    color: white;
+}
+
+.menu-category {
+    margin-bottom: 50px;
+}
+
+.menu-category h2 {
+    color: gold;
+    font-size: 30px;
+    margin-bottom: 25px;
+    border-bottom: 1px solid gold;
+    padding-bottom: 15px;
+}
+
+.menu-filters {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 50px;
+}
+
+.menu-filters a {
+    display: inline-block;
+    background-color: antiquewhite;
+    color: black;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 30px;
+    font-size: 16px;
+}
+
+.menu-filters a:hover {
+    background-color: gold;
+    color: black;
+}
+
+.menu-category {
+    scroll-margin-top: 30px;
+    margin-bottom: 60px;
+}
+
+
+.food-card {
+    width: 280px;
+    background-color: #252525;
+    padding: 15px;
+    border-radius: 12px;
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.food-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+
+.menu-category {
+    display: none;
+}
+
+.food-menu:has(#filter-all:checked) .menu-category {
+    display: block;
+}
+
+.food-menu:has(#filter-appetizers:checked) #appetizers {
+    display: block;
+}
+
+.food-menu:has(#filter-main-courses:checked) #main-courses {
+    display: block;
+}
+
+.food-menu:has(#filter-desserts:checked) #desserts {
+    display: block;
+}
+
+.food-menu:has(#filter-beverages:checked) #beverages {
+    display: block;
+}
+
+
+.menu-filters {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 50px;
+}
+
+.menu-filters input {
+    display: none;
+}
+
+.menu-filters label {
+    background-color: #252525;
+    color: #f5f0e8;
+    padding: 12px 25px;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.menu-filters input:checked+label {
+    background-color: #c9a45c;
+    color: #000;
+}
+
+.view-offers {
+    text-align: center;
+    padding: 50px 20px;
+    background-color: #171717;
+}
+
+.view-offers p {
+    color: white;
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.view-offers a {
+    display: inline-block;
+    background-color: gold;
+    color: black;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 5px;
+}
+
+.offers-page {
+    background-color: #171717;
+    color: white;
+    padding: 80px 8%;
+}
+
+.offers-heading h1 {
+    font-size: 45px;
+    margin: 15px 0;
+}
+
+.offers-heading p {
+    color: #cccccc;
+    font-size: 16px;
+}
+
+.offers-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    padding: 50px 8%;
+    background-color: black;
+}
+
+.offer-card {
+    width: 280px;
+    padding: 25px;
+    background-color: dimgray;
+    color: white;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.offer-card h2 {
+    color: gold;
+    margin-bottom: 15px;
+}
+
+.offer-card p {
+    color: lightgray;
+    line-height: 1.6;
+}
+
+.offer-card h3 {
+    color: gold;
+    margin-top: 20px;
+}
+
+.offer-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.food-card details {
+    margin-top: 15px;
+    text-align: left;
+}
+
+.food-card summary {
+    display: inline-block;
+    background-color: gold;
+    color: black;
+    cursor: pointer;
+    font-weight: bold;
+    padding: 8px 18px;
+    border-radius: 5px;
+    list-style: none;
+}
+
+.food-card details p {
+    color: lightgray;
+    font-size: 14px;
+    line-height: 1.6;
+}

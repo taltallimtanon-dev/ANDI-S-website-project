@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Menu</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header>
+  <nav>
+    <div class="logo">
+      <img src="IMAGES/logo.jpeg" alt="Logo">
+      <h1>ANDI'S</h1>
+    </div>
+    <ul>
+      <li><a href="PIZZA.html">Home</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="menu.html">Menu</a></li>
+      <li><a href="offers.html">Special Offers</a></li>
+      <li><a href="reservation.html">Reservation</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <a href="reservation.html" class="reserve-btn">
+      Reserve a Table
+    </a>
+  </nav>
+</header>
+
+<section class="menu-page">
+  
+  <div class="menu-heading">
+    <p class="small-heading">DISCOVER OUR MENU</p>
+    
+    <h1>Our Menu</h1>
+    
+    <p>Explore our selection of freshly prepared dishes.</p>
+  </div>
+  
+</section>
+
+<section class="food-menu" id="all">
+<div class="menu-filters">
+  
+  <input type="radio" name="category" id="filter-all" checked>
+  <label for="filter-all">All</label>
+  
+  <input type="radio" name="category" id="filter-appetizers">
+  <label for="filter-appetizers">Appetizers</label>
+  
+  <input type="radio" name="category" id="filter-main-courses">
+  <label for="filter-main-courses">Main Courses</label>
+  
+  <input type="radio" name="category" id="filter-desserts">
+  <label for="filter-desserts">Desserts</label>
+  
+  <input type="radio" name="category" id="filter-beverages">
+  <label for="filter-beverages">Beverages</label>
+  
+</div>
+  
+ <div class="menu-category" id="appetizers">
+  
+  <h2>Appetizers</h2>
+  
+  <div class="food-container">
+    
+    <div class="food-card">
+      <img src="IMAGES/appetizer1.jpg" alt="Garlic Bread">
+      
+      <h3>Garlic Bread</h3>
+      
+      <p>Toasted bread with garlic butter and herbs.</p>
+      
+      <b class="price">₱180</b>
+    </div>
+    
+    <div class="food-card">
+      <img src="IMAGES/appetizer2.jpg" alt="Mozzarella Sticks">
+      
+      <h3>Mozzarella Sticks</h3>
+      
+      <p>Golden-fried mozzarella cheese sticks.
+</p>
+      
+      <b class="price">₱200</b>
+    </div>
+    
+    <div class="food-card">
+  <img src="IMAGES/appetizer2.jpg" alt="cheesy nachos">
+  
+  <h3>Cheesy Nachos</h3>
+  
+  <p>Tortilla chips topped with cheese and salsa.
+  </p>
+  
+  <b class="price">₱150</b>
+</div>
+    
+  </div>
+  
+</div>
+  
+  <div class="menu-category" id="main-courses">
+    <h2>Main Courses</h2>
+    <div class="food-container">
+  
+  <div class="food-card">
+    <img src="IMAGES/pepperoni.jpg" alt="Classic Pepperoni Pizza">
+    <h3>Classic Pepperoni Pizza</h3>
+    <p>Pizza topped with pepperoni and mozzarella cheese.</p>
+    <b class="price">₱215</b>
+      <details>
+    <summary>View Details</summary>
+    
+    <p>Ingredients: Pepperoni, mozzarella cheese, tomato sauce, and fresh dough.</p>
+    
+    <p>Serving Size: Large</p>
+    
+  </details>
+  </div>
+  
+  <div class="food-card">
+    <img src="IMAGES/four-cheese.jpg" alt="Four Cheese Pizza">
+    <h3>Four Cheese Pizza</h3>
+    <p>A delicious blend of four different cheeses.</p>
+    <b class="price">₱220</b>
+  </div>
+  
+  <div class="food-card">
+    <img src="IMAGES/hawaiian.jpg" alt="Hawaiian Pizza">
+    <h3>Hawaiian Pizza</h3>
+    <p>Ham, pineapple, and mozzarella cheese.</p>
+    <b class="price">₱250</b>
+  </div>
+  
+  <div class="food-card">
+    <img scr="IMAGES/carbonara.jpg" alt="carbonara">
+    <h3>Creamy Carbonara</h3>
+    <p>Pasta served in a rich and creamy sauce.</p>
+    <b class="price">₱250</b>
+  </div>
+    </div>
+  
+  </div>
+  
+  <div class="menu-category" id="desserts">
+    <h2>Desserts</h2>
+     <div class="food-container">
+   
+   <div class="food-card">
+     <img src="IMAGES/lava-cake.jpg" alt="Chocolate Lava Cake">
+     <h3>Chocolate Lava Cake</h3>
+     <p>Warm chocolate cake with a gooey chocolate center.</p>
+     <b class="price">₱180</b>
+   </div>
+   
+   <div class="food-card">
+     <img src="IMAGES/tiramisu.jpg" alt="Tiramisu">
+     <h3>Tiramisu</h3>
+     <p>Creamy coffee-flavored Italian dessert.</p>
+     <b class="price">₱200</b>
+   </div>
+   
+   <div class="food-card">
+     <img src="IMAGES/cheesecake.jpg" alt="Cheesecake">
+     <h3>Cheesecake</h3>
+     <p>Smooth and creamy classic cheesecake.</p>
+     <b class="price">₱190</b>
+   </div>
+   
+   <div class="food-card">
+     <img src="IMAGES/brownies.jpg" alt="Brownies">
+     <h3>Brownies</h3>
+     <p>Rich and fudgy chocolate brownies.</p>
+     <b class="price">₱120</b>
+   </div>
+   
+   <div class="food-card">
+     <img src="IMAGES/ice-cream.jpg" alt="Ice Cream">
+     <h3>Ice Cream</h3>
+     <p>Creamy vanilla or chocolate ice cream.</p>
+     <b class="price">₱100</b>
+   </div>
+   
+ </div>
+  </div>
+  
+  <div class="menu-category" id="beverages">
+    <h2>Beverages</h2>
+      <div class="food-container">
+    
+    <div class="food-card">
+      <img src="IMAGES/iced-tea.jpg" alt="Iced Tea">
+      <h3>Iced Tea</h3>
+      <p>Refreshing homemade iced tea.</p>
+      <b class="price">₱90</b>
+    </div>
+    
+    <div class="food-card">
+      <img src="IMAGES/lemonade.jpg" alt="Lemonade">
+      <h3>Lemonade</h3>
+      <p>Fresh and refreshing lemon drink.</p>
+      <b class="price">₱100</b>
+    </div>
+    
+    <div class="food-card">
+      <img src="IMAGES/iced-coffee.jpg" alt="Iced Coffee">
+      <h3>Iced Coffee</h3>
+      <p>Chilled coffee with a smooth taste.</p>
+      <b class="price">₱120</b>
+    </div>
+    
+    <div class="food-card">
+      <img src="IMAGES/coke.jpg" alt="Coke">
+      <h3>Coke</h3>
+      <p>Classic Coca-Cola served cold.</p>
+      <b class="price">₱80</b>
+    </div>
+    
+    <div class="food-card">
+      <img src="IMAGES/water.jpg" alt="Bottled Water">
+      <h3>Bottled Water</h3>
+      <p>Purified drinking water.</p>
+      <b class="price">₱50</b>
+    </div>
+    
+  </div>
+  </div>
+  
+</section>
+<div class="view-offers">
+  <p>Looking for something special?</p>
+  <a href="offers.html">View Special Offers</a>
+</div>
+  
+</body>
+
+</html>
