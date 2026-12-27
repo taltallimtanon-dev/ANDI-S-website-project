@@ -8,7 +8,61 @@
 </head>
   <link rel="stylesheet" href="style.css">
 
+ <style>
+    /* Page background color */
+    body {
+      background-color: #f4f1ea;
+      font-family: Arial, sans-serif;
+    }
+
+    /* Form card background and text color */
+    form {
+      background-color: #ffffff;
+      color: #333333;
+      max-width: 400px;
+      margin: 40px auto;
+      padding: 25px;
+      border-radius: 8px;
+      border: 2px solid #d4a373; /* Form border color */
+    }
+
+    /* Heading color */
+    h2 {
+      color: #8b4513;
+      text-align: center;
+    }
+
+    /* Input boxes styling and border color */
+    input, select {
+      width: 100%;
+      padding: 10px;
+      margin: 8px 0 16px 0;
+      border: 1px solid #cccccc;
+      background-color: #fafafa;
+      color: #000000;
+      box-sizing: border-box;
+    }
+
+    /* Submit button background and text color */
+    button {
+      width: 100%;
+      padding: 12px;
+      background-color: #e3a20af6; /* Button color */
+      color: #ffffff;            /* Button text color */
+      border: none;
+      border-radius: 5px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #e9a507;
+    }
+  </style>
+</head>
+
 <body>
+
       <header>
       <nav>
         <div class="logo">
@@ -26,6 +80,76 @@
         <a href="reservation.html" class="reserve-btn">
           Reserve a Table
         </a>
+
+         <main>
+  </style>
+<body>
+  <form>
+    <h2>Reservation</h2>
+    <button type="submit">Book Now</button>
+  </form>
+</body>
+</html>
+    <h2 style="color: #e9b109;">Reserve a Table</h2>
+    <p style="color: #f6f0f0;">
+  Fill out the form below to book your table at <span style="color: #ecd109; font-weight: bold;">ANDY'S</span>.
+</p>
+
+    <form action="#" method="POST">
+      <div>
+        <label for="name">Full Name:</label><br>
+        <input type="text" id="name" name="name" required>
+      </div>
+      <br>
+
+      <div>
+        <label for="phone">Phone Number:</label><br>
+        <input type="tel" id="phone" name="phone" required>
+      </div>
+      <br>
+
+      <div>
+        <label for="email">Email Address:</label><br>
+        <input type="email" id="email" name="email" required>
+      </div>
+      <br>
+
+      <div>
+        <label for="date">Date:</label><br>
+        <input type="date" id="date" name="date" required>
+      </div>
+      <br>
+
+      <div>
+        <label for="time">Time:</label><br>
+        <input type="time" id="time" name="time" required>
+      </div>
+      <br>
+
+      <div>
+        <label for="guests">Number of Guests:</label><br>
+        <select id="guests" name="guests">
+          <option value="1">1 Person</option>
+          <option value="2">2 People</option>
+          <option value="3">3 People</option>
+          <option value="4">4 People</option>
+          <option value="5+">5+ People</option>
+        </select>
+      </div>
+      <br>
+
+      <div>
+        <label for="requests">Special Requests:</label><br>
+        <textarea id="requests" name="requests" rows="4" cols="30"></textarea>
+      </div>
+      <br>
+
+      <button type="submit">Book Table</button>
+    </form>
+  </main>
+
+        
+
       </nav>
     </header>
   
